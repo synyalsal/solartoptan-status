@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 804,
-    "timeDay": 429,
+    "time": 803,
+    "timeDay": 420,
     "timeWeek": 366,
-    "timeMonth": 804,
-    "timeYear": 804,
+    "timeMonth": 803,
+    "timeYear": 803,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 770,
-    "timeDay": 303,
+    "time": 769,
+    "timeDay": 295,
     "timeWeek": 269,
-    "timeMonth": 770,
-    "timeYear": 770,
+    "timeMonth": 769,
+    "timeYear": 769,
     "dailyMinutesDown": {}
   },
   {
@@ -46,11 +46,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 632,
-    "timeDay": 271,
+    "time": 631,
+    "timeDay": 266,
     "timeWeek": 239,
-    "timeMonth": 632,
-    "timeYear": 632,
+    "timeMonth": 631,
+    "timeYear": 631,
     "dailyMinutesDown": {}
   },
   {
@@ -88,8 +88,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 595,
-    "timeDay": 449,
-    "timeWeek": 553,
+    "timeDay": 453,
+    "timeWeek": 552,
     "timeMonth": 595,
     "timeYear": 595,
     "dailyMinutesDown": {}
@@ -106,8 +106,8 @@
     "uptimeMonth": "99.88%",
     "uptimeYear": "99.88%",
     "time": 600,
-    "timeDay": 620,
-    "timeWeek": 596,
+    "timeDay": 613,
+    "timeWeek": 593,
     "timeMonth": 600,
     "timeYear": 600,
     "dailyMinutesDown": {
@@ -122,15 +122,15 @@
     "url": "https://api.solartoptan.com/health/ready?component=worker",
     "icon": "https://raw.githubusercontent.com/synyalsal/solartoptan-status/master/assets/icons/cpu.svg",
     "slug": "arka-plan-isleri",
-    "status": "up",
+    "status": "down",
     "uptime": "98.17%",
-    "uptimeDay": "99.49%",
-    "uptimeWeek": "99.04%",
+    "uptimeDay": "99.48%",
+    "uptimeWeek": "99.53%",
     "uptimeMonth": "98.17%",
     "uptimeYear": "98.17%",
     "time": 480,
-    "timeDay": 487,
-    "timeWeek": 470,
+    "timeDay": 485,
+    "timeWeek": 469,
     "timeMonth": 480,
     "timeYear": 480,
     "dailyMinutesDown": {
@@ -161,7 +161,8 @@
       "2026-12-06": 9,
       "2026-12-07": 4,
       "2026-12-08": 9,
-      "2026-12-09": 7
+      "2026-12-09": 7,
+      "2026-12-10": 0
     }
   },
   {
@@ -176,8 +177,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 219,
-    "timeDay": 276,
-    "timeWeek": 231,
+    "timeDay": 274,
+    "timeWeek": 230,
     "timeMonth": 219,
     "timeYear": 219,
     "dailyMinutesDown": {}
