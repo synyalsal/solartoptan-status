@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 777,
     "timeDay": 359,
-    "timeWeek": 354,
+    "timeWeek": 356,
     "timeMonth": 759,
     "timeYear": 777,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 741,
     "timeDay": 312,
-    "timeWeek": 255,
+    "timeWeek": 256,
     "timeMonth": 724,
     "timeYear": 741,
     "dailyMinutesDown": {}
@@ -48,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 607,
     "timeDay": 193,
-    "timeWeek": 224,
+    "timeWeek": 225,
     "timeMonth": 592,
     "timeYear": 607,
     "dailyMinutesDown": {}
@@ -66,7 +66,7 @@
     "uptimeYear": "99.87%",
     "time": 1189,
     "timeDay": 1217,
-    "timeWeek": 1142,
+    "timeWeek": 1147,
     "timeMonth": 1187,
     "timeYear": 1189,
     "dailyMinutesDown": {
@@ -89,7 +89,7 @@
     "uptimeYear": "100.00%",
     "time": 591,
     "timeDay": 435,
-    "timeWeek": 519,
+    "timeWeek": 521,
     "timeMonth": 579,
     "timeYear": 591,
     "dailyMinutesDown": {}
@@ -107,7 +107,7 @@
     "uptimeYear": "99.89%",
     "time": 602,
     "timeDay": 618,
-    "timeWeek": 608,
+    "timeWeek": 609,
     "timeMonth": 603,
     "timeYear": 602,
     "dailyMinutesDown": {
@@ -122,15 +122,15 @@
     "url": "https://api.solartoptan.com/health/ready?component=worker",
     "icon": "https://raw.githubusercontent.com/synyalsal/solartoptan-status/master/assets/icons/cpu.svg",
     "slug": "arka-plan-isleri",
-    "status": "down",
-    "uptime": "98.25%",
+    "status": "up",
+    "uptime": "98.24%",
     "uptimeDay": "99.50%",
     "uptimeWeek": "99.48%",
-    "uptimeMonth": "98.19%",
-    "uptimeYear": "98.25%",
+    "uptimeMonth": "98.18%",
+    "uptimeYear": "98.24%",
     "time": 480,
-    "timeDay": 474,
-    "timeWeek": 480,
+    "timeDay": 479,
+    "timeWeek": 483,
     "timeMonth": 480,
     "timeYear": 480,
     "dailyMinutesDown": {
@@ -164,7 +164,7 @@
       "2026-12-09": 7,
       "2026-12-10": 7,
       "2026-12-11": 7,
-      "2026-12-12": 0
+      "2026-12-12": 7
     }
   },
   {
@@ -180,7 +180,7 @@
     "uptimeYear": "100.00%",
     "time": 218,
     "timeDay": 178,
-    "timeWeek": 201,
+    "timeWeek": 202,
     "timeMonth": 218,
     "timeYear": 218,
     "dailyMinutesDown": {}
