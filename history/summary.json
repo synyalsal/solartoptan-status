@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 747,
-    "timeDay": 254,
-    "timeWeek": 361,
-    "timeMonth": 680,
-    "timeYear": 747,
+    "time": 746,
+    "timeDay": 255,
+    "timeWeek": 360,
+    "timeMonth": 679,
+    "timeYear": 746,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 703,
-    "timeDay": 95,
+    "time": 702,
+    "timeDay": 96,
     "timeWeek": 249,
-    "timeMonth": 613,
-    "timeYear": 703,
+    "timeMonth": 611,
+    "timeYear": 702,
     "dailyMinutesDown": {}
   },
   {
@@ -47,9 +47,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 577,
-    "timeDay": 92,
+    "timeDay": 94,
     "timeWeek": 223,
-    "timeMonth": 512,
+    "timeMonth": 511,
     "timeYear": 577,
     "dailyMinutesDown": {}
   },
@@ -65,9 +65,9 @@
     "uptimeMonth": "99.87%",
     "uptimeYear": "99.88%",
     "time": 1183,
-    "timeDay": 1072,
-    "timeWeek": 1156,
-    "timeMonth": 1180,
+    "timeDay": 1065,
+    "timeWeek": 1157,
+    "timeMonth": 1181,
     "timeYear": 1183,
     "dailyMinutesDown": {
       "2026-11-13": 2,
@@ -87,11 +87,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 584,
-    "timeDay": 472,
-    "timeWeek": 514,
+    "time": 585,
+    "timeDay": 480,
+    "timeWeek": 518,
     "timeMonth": 561,
-    "timeYear": 584,
+    "timeYear": 585,
     "dailyMinutesDown": {}
   },
   {
@@ -107,7 +107,7 @@
     "uptimeYear": "99.89%",
     "time": 599,
     "timeDay": 571,
-    "timeWeek": 610,
+    "timeWeek": 609,
     "timeMonth": 601,
     "timeYear": 599,
     "dailyMinutesDown": {
@@ -129,8 +129,8 @@
     "uptimeMonth": "98.15%",
     "uptimeYear": "98.31%",
     "time": 477,
-    "timeDay": 433,
-    "timeWeek": 472,
+    "timeDay": 434,
+    "timeWeek": 471,
     "timeMonth": 476,
     "timeYear": 477,
     "dailyMinutesDown": {
@@ -180,11 +180,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 213,
+    "time": 212,
     "timeDay": 117,
     "timeWeek": 201,
     "timeMonth": 212,
-    "timeYear": 213,
+    "timeYear": 212,
     "dailyMinutesDown": {}
   }
 ]
