@@ -1,7 +1,7 @@
 url: https://api.solartoptan.com/health/ready?component=worker
 status: up
 code: 200
-responseTime: 628
-lastUpdated: 2026-12-16T01:03:06.031Z
+responseTime: 273
+lastUpdated: 2026-12-16T02:02:57.385Z
 startTime: 2026-11-10T15:11:20.683Z
 generator: Upptime <https://github.com/upptime/upptime>
