@@ -1,7 +1,7 @@
 url: https://solartoptan.com/api/search
-status: up
+status: degraded
 code: 200
-responseTime: 1141
-lastUpdated: 2026-12-17T12:02:57.519Z
+responseTime: 27315
+lastUpdated: 2026-12-17T12:42:23.601Z
 startTime: 2026-11-10T14:10:24.123Z
 generator: Upptime <https://github.com/upptime/upptime>
