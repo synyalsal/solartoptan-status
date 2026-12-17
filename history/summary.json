@@ -122,14 +122,14 @@
     "url": "https://api.solartoptan.com/health/ready?component=worker",
     "icon": "https://raw.githubusercontent.com/synyalsal/solartoptan-status/master/assets/icons/cpu.svg",
     "slug": "arka-plan-isleri",
-    "status": "down",
-    "uptime": "98.42%",
-    "uptimeDay": "99.97%",
+    "status": "up",
+    "uptime": "98.41%",
+    "uptimeDay": "99.66%",
     "uptimeWeek": "99.50%",
     "uptimeMonth": "98.16%",
-    "uptimeYear": "98.42%",
+    "uptimeYear": "98.41%",
     "time": 478,
-    "timeDay": 475,
+    "timeDay": 474,
     "timeWeek": 472,
     "timeMonth": 479,
     "timeYear": 478,
@@ -168,7 +168,7 @@
       "2026-12-13": 9,
       "2026-12-14": 7,
       "2026-12-15": 14,
-      "2026-12-17": 0
+      "2026-12-17": 5
     }
   },
   {
