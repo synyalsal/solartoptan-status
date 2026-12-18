@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 701,
-    "timeDay": 294,
+    "timeDay": 290,
     "timeWeek": 325,
     "timeMonth": 524,
     "timeYear": 701,
@@ -49,7 +49,7 @@
     "time": 535,
     "timeDay": 173,
     "timeWeek": 175,
-    "timeMonth": 340,
+    "timeMonth": 338,
     "timeYear": 535,
     "dailyMinutesDown": {}
   },
@@ -67,7 +67,7 @@
     "time": 1213,
     "timeDay": 2135,
     "timeWeek": 1320,
-    "timeMonth": 1187,
+    "timeMonth": 1186,
     "timeYear": 1213,
     "dailyMinutesDown": {
       "2026-11-13": 2,
@@ -109,7 +109,7 @@
     "time": 627,
     "timeDay": 1453,
     "timeWeek": 736,
-    "timeMonth": 635,
+    "timeMonth": 636,
     "timeYear": 627,
     "dailyMinutesDown": {
       "2026-11-13": 2,
@@ -124,15 +124,15 @@
     "url": "https://api.solartoptan.com/health/ready?component=worker",
     "icon": "https://raw.githubusercontent.com/synyalsal/solartoptan-status/master/assets/icons/cpu.svg",
     "slug": "arka-plan-isleri",
-    "status": "down",
-    "uptime": "98.44%",
-    "uptimeDay": "99.25%",
+    "status": "up",
+    "uptime": "98.43%",
+    "uptimeDay": "99.11%",
     "uptimeWeek": "99.44%",
-    "uptimeMonth": "98.20%",
-    "uptimeYear": "98.44%",
+    "uptimeMonth": "98.18%",
+    "uptimeYear": "98.43%",
     "time": 486,
-    "timeDay": 744,
-    "timeWeek": 511,
+    "timeDay": 757,
+    "timeWeek": 512,
     "timeMonth": 485,
     "timeYear": 486,
     "dailyMinutesDown": {
@@ -171,7 +171,7 @@
       "2026-12-14": 7,
       "2026-12-15": 14,
       "2026-12-17": 11,
-      "2026-12-18": 0
+      "2026-12-18": 7
     }
   },
   {
